@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python scripts/fetch.py)",
+      "Bash(python scripts/send_report.py)",
+      "Bash(python scripts/watcher.py)",
+      "Bash(python scripts/send_bug_report.py)",
+      "Read(scripts/news.json)",
+      "Read(scripts/new_markets.json)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

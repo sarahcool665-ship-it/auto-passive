@@ -1,0 +1,6 @@
+{
+  "recipient_email": "your-email@gmail.com",
+  "sender_email": "your-sender@gmail.com",
+  "subject_prefix": "[HN Digest]",
+  "calci_report_to": "support@calci.com"
+}
